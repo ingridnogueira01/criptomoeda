@@ -1,0 +1,263 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff0f5;
+    color: #4a2638;
+}
+
+header {
+    background: #6b2948;
+    color: white;
+    padding: 24px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+header h1 {
+    color: #ffc0cb;
+    font-size: 27px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ffc0cb;
+}
+
+main {
+    width: 88%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+.boas-vindas {
+    background: linear-gradient(120deg, #8e3b63, #d66b9b);
+    color: white;
+    padding: 40px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 45px;
+}
+
+.boas-vindas h2 {
+    font-size: 30px;
+    max-width: 500px;
+    margin: 14px 0;
+}
+
+.boas-vindas p {
+    line-height: 1.6;
+}
+
+.etiqueta {
+    color: #ffe0eb;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.saldo {
+    background: #ffffff20;
+    border: 1px solid #ffffff40;
+    padding: 25px;
+    border-radius: 12px;
+    min-width: 220px;
+}
+
+.saldo h2 {
+    font-size: 27px;
+    margin: 12px 0;
+}
+
+section {
+    margin-bottom: 45px;
+}
+
+section > h2 {
+    font-size: 24px;
+    color: #8e3b63;
+    margin-bottom: 10px;
+}
+
+.descricao {
+    color: #88717c;
+    margin-bottom: 20px;
+}
+
+.grade {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.item {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #f3dce7;
+    box-shadow: 0 4px 12px #6b294810;
+}
+
+.item h3 {
+    color: #c04f83;
+    margin-bottom: 13px;
+}
+
+.item p {
+    margin: 8px 0;
+    color: #79616d;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.formulario,
+.confirmacao {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 650px;
+    border: 1px solid #f3dce7;
+    box-shadow: 0 4px 12px #6b294810;
+}
+
+.formulario label,
+.confirmacao label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.formulario input,
+.formulario select,
+.confirmacao input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e8c5d5;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+}
+
+.formulario input:focus,
+.formulario select:focus,
+.confirmacao input:focus {
+    border-color: #d66b9b;
+}
+
+button {
+    background: #c04f83;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #96365f;
+}
+
+.mensagem {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.confirmacao {
+    margin-top: 25px;
+}
+
+.confirmacao h3 {
+    color: #c04f83;
+    margin-bottom: 10px;
+}
+
+.confirmacao p {
+    line-height: 1.5;
+    color: #88717c;
+}
+
+.tabela-area {
+    background: white;
+    border-radius: 12px;
+    overflow-x: auto;
+    border: 1px solid #f3dce7;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #f3e4eb;
+    font-size: 14px;
+}
+
+th {
+    background: #f8dce9;
+    color: #8e3b63;
+}
+
+footer {
+    background: #6b2948;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    main {
+        width: 92%;
+    }
+
+    .boas-vindas {
+        padding: 25px;
+    }
+
+    .boas-vindas h2 {
+        font-size: 24px;
+    }
+
+    .saldo {
+        width: 100%;
+    }
+}

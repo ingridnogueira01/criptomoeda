@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cripto Nogueira</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Cripto Nogueira</h1>
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#moedas">Moedas</a>
+        <a href="#carteira">Carteira</a>
+        <a href="#operacoes">Operações</a>
+        <a href="#cadastro">Cadastro</a>
+    </nav>
+</header>
+
+<main>
+
+    <section id="inicio" class="boas-vindas">
+        <div>
+            <span class="etiqueta">SUA CORRETORA DIGITAL</span>
+            <h2>Invista e acompanhe suas criptomoedas.</h2>
+            <p>Consulte moedas, acompanhe sua carteira e registre suas operações.</p>
+        </div>
+        <div class="saldo">
+            <p>Saldo disponível</p>
+            <h2 id="saldo">Carregando...</h2>
+            <small>Conta em reais (BRL)</small>
+        </div>
+    </section>
+
+    <section id="moedas">
+        <h2>Criptomoedas disponíveis</h2>
+        <p class="descricao">Confira as moedas cadastradas na plataforma.</p>
+        <div id="lista-moedas" class="grade">Carregando...</div>
+    </section>
+
+    <section id="carteira">
+        <h2>Minha carteira</h2>
+        <p class="descricao">Veja suas quantidades de criptomoedas.</p>
+        <div id="lista-carteiras" class="grade">Carregando...</div>
+    </section>
+
+    <section id="operacoes">
+        <h2>Comprar ou vender</h2>
+        <p class="descricao">Registre uma operação na sua conta.</p>
+
+        <form id="form-operacao" class="formulario">
+            <label>Seu ID de usuário</label>
+            <input type="number" id="usuario-operacao" value="1" min="1" required>
+
+            <label>Criptomoeda</label>
+            <select id="cripto-operacao" required></select>
+
+            <label>Tipo de operação</label>
+            <select id="tipo-operacao" required>
+                <option value="COMPRA">Comprar</option>
+                <option value="VENDA">Vender</option>
+            </select>
+
+            <label>Quantidade</label>
+            <input type="number" id="quantidade-operacao"
+                   min="0.00000001" step="0.00000001" required>
+
+            <button type="submit">Confirmar operação</button>
+            <p id="mensagem-operacao" class="mensagem"></p>
+        </form>
+    </section>
+
+    <section id="transacoes">
+        <h2>Histórico de operações</h2>
+        <div id="lista-transacoes" class="tabela-area">Carregando...</div>
+    </section>
+
+    <section id="cadastro">
+        <h2>Cadastro de usuário</h2>
+        <p class="descricao">Preencha os dados para criar uma conta.</p>
+
+        <form id="form-cadastro" class="formulario">
+            <label>Nome completo</label>
+            <input type="text" name="nome" required>
+
+            <label>E-mail</label>
+            <input type="email" name="email" required>
+
+            <label>Telefone</label>
+            <input type="text" name="telefone" required>
+
+            <label>CPF</label>
+            <input type="text" name="cpf" required>
+
+            <label>CEP</label>
+            <input type="text" name="cep" required>
+
+            <label>Estado</label>
+            <input type="text" name="estado" required>
+
+            <label>Cidade</label>
+            <input type="text" name="cidade" required>
+
+            <label>Rua</label>
+            <input type="text" name="rua" required>
+
+            <label>Bairro</label>
+            <input type="text" name="bairro" required>
+
+            <label>Número</label>
+            <input type="text" name="numero" required>
+
+            <button type="submit">Cadastrar</button>
+            <p id="mensagem-cadastro" class="mensagem"></p>
+        </form>
+
+        <div class="confirmacao">
+            <h3>Confirmação de e-mail</h3>
+            <p>Para esta demonstração escolar, a confirmação é simulada pelo botão abaixo.</p>
+            <label>ID do usuário cadastrado</label>
+            <input type="number" id="id-confirmacao" min="1">
+            <button id="botao-confirmar" type="button">Confirmar e-mail</button>
+            <p id="mensagem-confirmacao" class="mensagem"></p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Cripto Nogueira | Projeto Integrador</p>
+    <p>Plataforma demonstrativa para fins educacionais.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
